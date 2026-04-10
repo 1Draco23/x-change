@@ -1,0 +1,619 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #f2f4f5;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ── Header ── */
+.header {
+    background: #002f34;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    text-decoration: none;
+    color: white;
+}
+
+.logo span {
+    color: #23e5db;
+}
+
+.nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.nav a:hover {
+    color: #23e5db;
+}
+
+.nav a.active {
+    color: #23e5db;
+    font-weight: 600;
+}
+
+.sellBtn {
+    background: #23e5db;
+    border: none;
+    padding: 8px 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ── Login Container ── */
+.login-wrapper {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.login-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 36px;
+}
+
+.login-card h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #002f34;
+    margin-bottom: 6px;
+}
+
+.login-card .subtitle {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #23e5db;
+    box-shadow: 0 0 0 3px rgba(35, 229, 219, 0.15);
+}
+
+.password-wrap {
+    position: relative;
+}
+
+.password-wrap input {
+    padding-right: 42px;
+}
+
+.toggle-pass {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #888;
+    font-size: 16px;
+    padding: 0;
+}
+
+.toggle-pass:hover {
+    color: #002f34;
+}
+
+.forgot {
+    display: block;
+    text-align: right;
+    font-size: 12px;
+    color: #23e5db;
+    text-decoration: none;
+    margin-top: -10px;
+    margin-bottom: 22px;
+    font-weight: 500;
+}
+
+.forgot:hover {
+    text-decoration: underline;
+}
+
+.error-msg {
+    background: #fff0f0;
+    color: #d00;
+    border: 1px solid #fcc;
+    border-radius: 5px;
+    padding: 10px 14px;
+    font-size: 13px;
+    margin-bottom: 16px;
+    display: none;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background: #002f34;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.login-btn:hover {
+    background: #004a50;
+}
+
+.login-btn:active {
+    transform: scale(0.98);
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 22px 0;
+    color: #ccc;
+    font-size: 13px;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #e5e5e5;
+}
+
+.google-btn {
+    width: 100%;
+    padding: 11px;
+    border: 1.5px solid #ddd;
+    border-radius: 6px;
+    background: white;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    color: #333;
+    font-weight: 500;
+}
+
+.google-btn:hover {
+    border-color: #aaa;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.google-icon {
+    width: 18px;
+    height: 18px;
+}
+
+.signup-link {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 13px;
+    color: #666;
+}
+
+.signup-link a {
+    color: #002f34;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+/* ── Footer ── */
+.footer {
+    background: #002f34;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ── Success overlay ── */
+.success-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 47, 52, 0.92);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.success-overlay .check {
+    font-size: 56px;
+    animation: pop 0.4s ease;
+}
+
+.success-overlay p {
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.success-overlay small {
+    color: #23e5db;
+    font-size: 13px;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0);
+    }
+
+    70% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+body {
+    background: #f2f4f5;
+}
+
+.header {
+    background: #002f34;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #23e5db;
+}
+
+.nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+.sellBtn {
+    background: #23e5db;
+    border: none;
+    padding: 8px 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.searchSection {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background: white;
+}
+
+.searchSection input {
+    width: 60%;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.searchSection button {
+    padding: 10px 20px;
+    border: none;
+    background: #002f34;
+    color: white;
+}
+
+.categories {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    background: white;
+}
+
+.cat {
+    padding: 10px 15px;
+    background: #e9ecef;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.products {
+    display: grid;
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    padding: 12px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.imgBox {
+    height: 180px;
+    background: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.imgBox img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.location {
+    color: gray;
+    font-size: 14px;
+}
+
+.footer {
+    background: #002f34;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ── Nav active link ── */
+.nav a.active {
+    color: #23e5db;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    color: #23e5db;
+}
+
+/* ── Category active ── */
+.cat.active {
+    background: #002f34;
+    color: white;
+}
+
+.cat:hover {
+    background: #d0d3d6;
+}
+
+/* ── Products grid columns ── */
+.products {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+/* ── Card hover ── */
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    transition: all 0.2s ease;
+}
+
+/* ── Modal overlay ── */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-box {
+    background: white;
+    border-radius: 10px;
+    padding: 28px;
+    width: 90%;
+    max-width: 420px;
+    position: relative;
+}
+
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    color: #555;
+}
+
+.modal-img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background: #f5f5f5;
+    border-radius: 6px;
+    margin-bottom: 14px;
+}
+
+.modal-price {
+    color: green;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 6px 0;
+}
+
+.modal-loc {
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.contactBtn {
+    width: 100%;
+    padding: 10px;
+    background: #002f34;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.contactBtn:hover {
+    background: #004a50;
+}
+
+/* ── Sell form ── */
+.form-input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.submitBtn {
+    width: 100%;
+    padding: 10px;
+    background: #23e5db;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submitBtn:hover {
+    background: #1bc9c0;
+}
+
+/* ── Toast ── */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(80px);
+    background: #002f34;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 14px;
+    opacity: 0;
+    transition: all 0.3s ease;
+    z-index: 2000;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.searchSection {
+    display: flex;
+    gap: 10px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.sort-select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: white;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.modal-price {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.contactBtn {
+    width: 100%;
+    padding: 12px;
+    background: #002f34;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
